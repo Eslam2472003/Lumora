@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Register page</title>
+    <link href="https://fonts.googleapis.com/css2?family=Story+Script&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/all.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <div class="header-content">
+                <div class="header-left">
+                <a href="index.html"><img src="images/Logo3.png" alt="Logo" class="logo-img"></a>
+                <span class="heading">Lumora</span>
+            </div>  <!-- /header-left -->
+                <nav>
+                    <ul id="links">
+                        <li><a href="login.html">Login</a></li>
+                        <li><a href="register.html">register</a></li>
+                    </ul>
+                    <ul id="user-info">
+                        <li><a href="#" id="user"></a></li>
+                    </ul>
+                </nav>
+            </div>  <!-- /header-content -->
+        </div>  <!-- /container -->
+    </header>
+    <section class="section-form">
+        <form>
+            <div class="name-row">
+                <div class="input-group">
+                <label for="first-name">First Name</label>
+                <input type="text" placeholder="First Name" id="firstName">
+                </div>
+                <div class="input-group">
+                <label for="last-name">Last Name</label>
+                <input type="text" placeholder="Last Name" id="lastName">
+                </div>
+            </div>
+            <label for="email">Email</label>
+            <input type="email" placeholder="Enter Email" id="email">
+            <label for="password">Password</label>
+            <input type="password" placeholder="Enter password" id="password">
+            <input type="submit" value="Sign Up" id="sign-up">
+            <p class="account-text">
+                Have an account? <a href="login.html">Login</a>
+            </p>
+        </form>
+    </section>
+
+    <script src="js/register.js"></script>
+
+</body>
+</html>

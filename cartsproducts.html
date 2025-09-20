@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Carts Products</title>
+    <link href="https://fonts.googleapis.com/css2?family=Story+Script&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/all.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <div class="header-content">
+                <div class="header-left">
+                <a href="index.html"><img src="images/Logo3.png" alt="Logo" class="logo-img"></a>
+                <span class="heading">Lumora</span>
+            </div>  <!-- /header-left -->
+                <nav>
+                    <ul id="links">
+                        <li><a href="login.html">Sign In</a></li>
+                        <li><a href="register.html">Sign Up</a></li>
+                    </ul>
+                    <ul id="user-info">
+                        <li><a href="#" id="user"></a></li>
+                        <li class="shopping-cart">
+                            <i class="fa-solid fa-cart-shopping"></i>
+                            <span class="badge">0</span>
+                            <div class="carts-products">
+                                <div></div>
+                                <a href="cartsproducts.html">View All Products</a>
+                            </div>  <!-- /carts-products -->
+                        </li>
+                        <li><a href="login.html" id="logout">Log Out</a></li>
+                    </ul>
+                </nav>
+            </div>  <!-- /header-content -->
+        </div>  <!-- /container -->
+    </header>
+    <section class="home">
+        <div class="container">
+            <h2 class="cart-title"></h2>
+            <div id="cartContainer" class="cart-grid"></div>
+            <div id="totalPrice" class="total-price"></div>
+            <hr>
+            <h2 class="favorites-title">Favorite Items</h2>
+            <div id="favoritesContainer" class="cart-grid"></div>
+        </div>  <!-- /container -->
+    </section>
+    <script src="js/carts.js"></script>
+    <script src="js/user.js"></script>
+
+</body>
+</html>
