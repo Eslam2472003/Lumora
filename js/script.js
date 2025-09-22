@@ -27,21 +27,21 @@ let products = [
         title: "Concealer",
         price: 8,
         category: "face",
-        image: "images/concealer.jpg"
+        image: "images/Concealer.jpg"
     },
     {
         id: 2,
         title: "Eyeliner",
         price: 3,
         category: "eyes",
-        image: "images/eyeliner.jpg"
+        image: "images/Eyeliner.jpg"
     },
     {
         id: 3,
         title: "Lipglass",
         price: 4,
         category: "lips",
-        image: "images/lipglass.jpg"
+        image: "images/Lipglass.jpg"
     },
     {
         id: 4,
@@ -55,35 +55,35 @@ let products = [
         title: "Contouring",
         price: 6,
         category: "face",
-        image: "images/contouring.jpg"
+        image: "images/Contouring.jpg"
     },
     {
         id: 6,
         title: "Eye-shadow",
         price: 9,
         category: "eyes",
-        image: "images/eye-shadow.jpg"
+        image: "images/Eye-shadow.jpg"
     },
     {
         id: 7,
         title: "Highlighter",
         price: 7,
         category: "face",
-        image: "images/highlighter.jpg"
+        image: "images/Highlighter.jpg"
     },
     {
         id: 8,
         title: "Foundation",
         price: 11,
         category: "face",
-        image: "images/foundation.jpg"
+        image: "images/Foundation.jpg"
     },
     {
         id: 9,
         title: "Mascara",
         price: 4,
         category: "eyes",
-        image: "images/mascara.jpg"
+        image: "images/Mascara.jpg"
     },
 ]
 
